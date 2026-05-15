@@ -1,0 +1,23 @@
+# env / secrets — 絕不可進 git
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# Cloudflare
+.wrangler/
+.dev.vars
+
+# Node / Python
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/

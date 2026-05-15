@@ -1,0 +1,11 @@
+name = "workers-ai-chat"
+main = "src/worker.js"
+compatibility_date = "2026-05-01"
+
+# Workers AI binding — 讓程式可以用 env.AI.run() 呼叫
+[ai]
+binding = "AI"
+
+# 開發時的本地端口
+[dev]
+port = 8787
